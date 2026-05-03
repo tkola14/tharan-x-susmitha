@@ -41,7 +41,7 @@ export default function EventCard({ event, index = 0 }: Props) {
         {event.muhurtham && (
           <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-jost mb-3"
             style={{ background: `${event.accentColor}12`, color: event.accentColor, border: `1px solid ${event.accentColor}35` }}>
-            🪔 Sumuhurtham: {event.muhurtham}
+            🪷 Sumuhurtham: {event.muhurtham}
           </div>
         )}
 

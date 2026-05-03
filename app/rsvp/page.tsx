@@ -146,8 +146,11 @@ function RSVPFormInner() {
       <button type="submit" disabled={!attending || submitting}
         className="w-full py-4 rounded-full text-white font-jost text-xs tracking-widest uppercase transition-all hover:scale-[1.02] hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
         style={{ background: 'linear-gradient(135deg,#7A1C38,#A0720A)', minHeight: '52px' }}>
-        {submitting ? 'Sending…' : 'Send My RSVP 🌸'}
+        {submitting ? 'Sending…' : 'Send My RSVP'}
       </button>
+
+      <input type="hidden" name="invited_from" value="tharan-x-susmitha" />
+
     </form>
   )
 }

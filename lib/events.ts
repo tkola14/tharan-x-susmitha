@@ -33,7 +33,7 @@ export const EVENTS: Record<EventKey, WeddingEvent> = {
     accentColor: '#D97706',
     borderColor: 'rgba(217,119,6,0.3)',
     icon: '🌼',
-    attire: 'Any shades of Yellow 💛!',
+    attire: 'Any shades of Yellow 💛',
     description: 'Begin the celebrations with the sacred Haldi ceremony — a blessing of turmeric, love and new beginnings.',
   },
   sangeeth: {
@@ -50,7 +50,7 @@ export const EVENTS: Record<EventKey, WeddingEvent> = {
     accentColor: '#C4607A',
     borderColor: 'rgba(196,96,122,0.3)',
     icon: '🎶',
-    attire: '💃: Dark colored Indo-western outfits with little shimmer 🕺: Dark colored suits or Indo-western',
+    attire: '💃: Dark colored Indo-western outfits 🕺: Dark colored suits or Indo-western',
     description: 'An evening of music, dance and joyful celebrations with family and friends.',
   },
   wedding: {

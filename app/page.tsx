@@ -36,22 +36,22 @@ export default function HomePage() {
             You are cordially invited to celebrate
           </p>
 
-          {/* Susmitha — deep burgundy rose */}
+          {/* Tharan — deep terracotta */}
           <h1 className="font-italiana leading-[0.88] animate-fade-in"
-            style={{ fontSize: 'clamp(4rem,16vw,9rem)', color: '#7A1C38', animationDelay: '0.25s' }}>
-            Susmitha
+            style={{ fontSize: 'clamp(4rem,16vw,9rem)', color: '#7A3A10', animationDelay: '0.45s' }}>
+            Tharan
           </h1>
-
+          
           {/* & — warm gold */}
           <p className="font-cormorant italic text-2xl sm:text-3xl my-1 animate-fade-in"
             style={{ color: '#A0720A', animationDelay: '0.35s' }}>
             &amp;
           </p>
 
-          {/* Tharan — deep terracotta */}
+          {/* Susmitha — deep burgundy rose */}
           <h1 className="font-italiana leading-[0.88] animate-fade-in"
-            style={{ fontSize: 'clamp(4rem,16vw,9rem)', color: '#7A3A10', animationDelay: '0.45s' }}>
-            Tharan
+            style={{ fontSize: 'clamp(4rem,16vw,9rem)', color: '#7A1C38', animationDelay: '0.25s' }}>
+            Susmitha
           </h1>
 
           {/* Date */}
@@ -129,7 +129,6 @@ export default function HomePage() {
                 </p>
               </div>
             </ScrollReveal>
-
             <ScrollReveal delay={180}>
               <div className="glass-card p-6 sm:p-8">
                 <span className="font-jost text-[10px] tracking-widest uppercase block mb-3" style={{ color: '#7A1C38' }}>
@@ -212,7 +211,7 @@ export default function HomePage() {
             </h2>
             <p className="font-cormorant italic text-base sm:text-lg mb-10 sm:mb-14"
               style={{ color: 'rgba(255,255,255,0.45)' }}>
-              Seven Sacred Steps as One 🪔
+              Seven Sacred Steps as One 👫
             </p>
             <CountdownTimer />
           </ScrollReveal>

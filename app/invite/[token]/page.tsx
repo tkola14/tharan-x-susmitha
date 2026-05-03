@@ -54,17 +54,17 @@ export default function InvitePage({ params }: Props) {
             You Are Cordially Invited to Celebrate
           </p>
 
-          <h1 className="font-italiana leading-[0.88] animate-fade-in"
-            style={{ fontSize: 'clamp(3.5rem,14vw,8rem)', color: '#7A1C38', animationDelay: '0.22s' }}>
-            Susmitha
+          <h1 className="font-italiana leading-[0.88] mb-6 animate-fade-in"
+            style={{ fontSize: 'clamp(3.5rem,14vw,8rem)', color: '#7A3A10', animationDelay: '0.42s' }}>
+            Tharan
           </h1>
           <p className="font-cormorant italic text-2xl sm:text-3xl my-1 animate-fade-in"
             style={{ color: '#A0720A', animationDelay: '0.32s' }}>
             &amp;
           </p>
-          <h1 className="font-italiana leading-[0.88] mb-6 animate-fade-in"
-            style={{ fontSize: 'clamp(3.5rem,14vw,8rem)', color: '#7A3A10', animationDelay: '0.42s' }}>
-            Tharan
+          <h1 className="font-italiana leading-[0.88] animate-fade-in"
+            style={{ fontSize: 'clamp(3.5rem,14vw,8rem)', color: '#7A1C38', animationDelay: '0.22s' }}>
+            Susmitha
           </h1>
 
           {/* Events badge */}
@@ -166,7 +166,7 @@ export default function InvitePage({ params }: Props) {
             </span>
           </ScrollReveal>
           <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
-            <ScrollReveal delay={80}>
+          <ScrollReveal delay={80}>
               <div className="glass-card p-6 sm:p-8">
                 <span className="font-jost text-[10px] tracking-widest uppercase block mb-3"
                   style={{ color: '#A0720A' }}>
@@ -183,7 +183,7 @@ export default function InvitePage({ params }: Props) {
                 </p>
               </div>
             </ScrollReveal>
-            <ScrollReveal delay={160}>
+          <ScrollReveal delay={160}>
               <div className="glass-card p-6 sm:p-8">
                 <span className="font-jost text-[10px] tracking-widest uppercase block mb-3"
                   style={{ color: '#7A1C38' }}>
@@ -239,7 +239,7 @@ export default function InvitePage({ params }: Props) {
               Until the Saptapadi
             </p>
             <h2 className="font-italiana text-3xl sm:text-4xl text-white mb-1">
-              Seven Sacred Steps as One 🪔
+              Seven Sacred Steps as One 👫
             </h2>
             <p className="font-cormorant italic text-sm mb-10" style={{ color: 'rgba(255,255,255,0.4)' }}>
               July 3, 2026 · 9:13 AM CST
@@ -260,13 +260,13 @@ export default function InvitePage({ params }: Props) {
               Please respond by May 20, 2026
             </p>
             <p className="font-jost text-xs mb-8" style={{ color: '#9B6A40' }}>
-              Let us know so we can celebrate with you properly 🌸
+              Let us know so we can celebrate with you properly ❣️
             </p>
             <Link
               href={`/rsvp?token=${params.token}&events=${config.events.join(',')}`}
               className="inline-flex items-center justify-center px-10 py-4 rounded-full text-white font-jost text-xs tracking-widest uppercase hover:scale-105 transition-all shadow-md"
               style={{ background: 'linear-gradient(135deg,#7A1C38,#A0720A)' }}>
-              Send My RSVP 🌸
+              Send My RSVP
             </Link>
           </ScrollReveal>
         </div>
